@@ -1,0 +1,39 @@
+# Rust build artifacts
+/target/
+**/debug/
+**/release/
+Cargo.lock.bak
+
+# Node and frontend artifacts
+/ui/node_modules/
+/ui/dist/
+/ui/.vite/
+/ui/.cache/
+/ui/.parcel-cache/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# Project-specific data and snapshots (large/binary)
+/data/snapshots/
+/data/wal/
+*.wal
+order.log
+orderbook.snap
+
+# Cursor/agent artifacts
+.cursor/
+.agent-tools/
+
